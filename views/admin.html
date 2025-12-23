@@ -1,0 +1,21 @@
+<div class="container mt-4" ng-controller="AdminController">
+  <h2>Admin Panel</h2>
+  <table class="table table-bordered">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Cuisine</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr ng-repeat="res in restaurants">
+        <td>{{res.name}}</td>
+        <td>{{res.cuisine}}</td>
+        <td>
+          <button class="btn btn-danger btn-sm" ng-click="deleteRestaurant($index)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

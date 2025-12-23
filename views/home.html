@@ -1,0 +1,15 @@
+<div class="container mt-4" ng-controller="HomeController">
+  <h2>Restaurants</h2>
+  <div class="row">
+    <div class="col-md-4 mb-3" ng-repeat="res in restaurants">
+      <div class="card h-100">
+        <img ng-src="{{res.menu[0].image}}" class="card-img-top" alt="{{res.name}}">
+        <div class="card-body">
+          <h5 class="card-title">{{res.name}}</h5>
+          <p class="card-text">{{res.cuisine}}</p>
+          <a href="#!/menu/{{res.id}}" class="btn btn-primary">View Menu</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

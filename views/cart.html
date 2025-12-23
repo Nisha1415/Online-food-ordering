@@ -1,0 +1,11 @@
+<div class="container mt-4" ng-controller="CartController">
+  <h2>Your Cart</h2>
+  <ul class="list-group mb-3">
+    <li class="list-group-item d-flex justify-content-between align-items-center" ng-repeat="item in cart">
+      {{item.name}} - ${{item.price}}
+      <button class="btn btn-danger btn-sm" ng-click="remove($index)">Remove</button>
+    </li>
+  </ul>
+  <h4>Total: ${{total()}}</h4>
+  <button class="btn btn-primary" ng-click="checkout()">Place Order</button>
+</div>

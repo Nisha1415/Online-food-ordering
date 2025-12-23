@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Pizza Palace",
+    "cuisine": "Italian",
+    "menu": [
+      {"id": 101, "name": "Margherita Pizza", "price": 8, "image": "images/margherita.jpg"},
+      {"id": 102, "name": "Pepperoni Pizza", "price": 10, "image": "images/pepperoni.jpeg"}
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Sushi World",
+    "cuisine": "Japanese",
+    "menu": [
+      {"id": 201, "name": "Salmon Roll", "price": 12, "image": "images/salmon_roll.jpeg"},
+      {"id": 202, "name": "Tuna Roll", "price": 14, "image": "images/tuna_roll.jpeg"}
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Burger Haven",
+    "cuisine": "American",
+    "menu": [
+      {"id": 301, "name": "Cheese Burger", "price": 9, "image": "images/cheese_burger.jpeg"},
+      {"id": 302, "name": "Crispy Fries", "price": 4, "image": "images/fries.jpeg"}
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Taco Fiesta",
+    "cuisine": "Mexican",
+    "menu": [
+      {"id": 401, "name": "Chicken Taco", "price": 7, "image": "images/chicken_taco.jpeg"},
+      {"id": 402, "name": "Veggie Burrito", "price": 8, "image": "images/veggie_burrito.jpeg"}
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Curry Leaf",
+    "cuisine": "Indian",
+    "menu": [
+      {"id": 501, "name": "Butter Chicken", "price": 11, "image": "images/butter_chicken.jpeg"},
+      {"id": 502, "name": "Paneer Tikka", "price": 9, "image": "images/paneer_tikka.jpeg"}
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Dragon Wok",
+    "cuisine": "Chinese",
+    "menu": [
+      {"id": 601, "name": "Hakka Noodles", "price": 8, "image": "images/hakka_noodles.jpeg"},
+      {"id": 602, "name": "Chilli Chicken", "price": 10, "image": "images/chilli_chicken.jpeg"}
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Green Bowl",
+    "cuisine": "Healthy",
+    "menu": [
+      {"id": 701, "name": "Quinoa Salad", "price": 6, "image": "images/quinoa_salad.jpeg"},
+      {"id": 702, "name": "Avocado Toast", "price": 5, "image": "images/avocado_toast.jpeg"}
+    ]
+  },
+  {
+    "id": 8,
+    "name": "The Sweet Spot",
+    "cuisine": "Desserts",
+    "menu": [
+      {"id": 801, "name": "Chocolate Lava Cake", "price": 6, "image": "images/choco_lava.jpeg"},
+      {"id": 802, "name": "Ice Cream Sundae", "price": 5, "image": "images/icecream_sundae.jpeg"}
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Arabian Nights",
+    "cuisine": "Middle Eastern",
+    "menu": [
+      {"id": 901, "name": "Shawarma Roll", "price": 7, "image": "images/shawarma.jpeg"},
+      {"id": 902, "name": "Falafel Plate", "price": 8, "image": "images/falafel.jpeg"}
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Ocean Breeze",
+    "cuisine": "Seafood",
+    "menu": [
+      {"id": 1001, "name": "Grilled Fish", "price": 12, "image": "images/grilled_fish.jpeg"},
+      {"id": 1002, "name": "Prawn Curry", "price": 14, "image": "images/prawn_curry.jpeg"}
+    ]
+  }
+]
